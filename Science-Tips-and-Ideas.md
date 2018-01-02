@@ -8,7 +8,7 @@ Entropy may be understood as a measure of disorder within a macroscopic system.
  Since entropy is a function of the state of the system, a change in entropy of a system is determined by its initial and final states.
  It is often said that entropy is an expression of the disorder, or randomness of a system, or of our lack of information about it.
 
-There are Boltzmann, Shannon, and Gibbs entropy. Shannon is related with information theory and the other ones are associated with thermodynamic entropy concept.
+There are Boltzmann, Shannon, and Gibbs entropy. Shannon is related with information theory and the other ones are associated with thermodynamic entropy concept. Gibbs is based on probability theory.
 More about how they are related: http://spartanideas.msu.edu/2014/06/07/whose-entropy-is-it-anyway-part-1-boltzmann-shannon-and-gibbs/  (read it!)
 The Gibbs entropy of the equilibrium state Ω is proportional to the Shannon entropy 
 http://www.scholarpedia.org/article/Entropy/connections_between_different_meanings_of_entropy
