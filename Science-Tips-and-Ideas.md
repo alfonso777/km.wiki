@@ -25,6 +25,9 @@ It is a straightforward and powerful algorithm for the classification task. Even
 * **Gaussian process** (in statistics and probability theory) is a stochastic process (a collection of random variables indexed by time or space), such that every finite collection of those random variables has a multivariate normal distribution, i.e. every finite linear combination of them is normally distributed. 
 In Machine learning context: Gaussian Processes (GP) are a generic supervised learning method designed to solve regression and probabilistic classification problems. The advantages of Gaussian processes are: The prediction interpolates the observations (at least for regular kernels).
 
+* **Harmonic analysis** is a branch of mathematics concerned with the representation of functions or signals as the superposition of basic waves, and the study of and generalization of the notions of Fourier series and Fourier transforms (i.e. an extended form of Fourier analysis). 
+In the past two centuries, it has become a vast subject with applications in areas as diverse as number theory, representation theory, signal processing, quantum mechanics, tidal analysis and neuroscience.
+
 * Kernel Cookbook
 http://www.cs.toronto.edu/~duvenaud/cookbook/index.html
 * Data science map: http://www.saedsayad.com/naive_bayesian.htm
