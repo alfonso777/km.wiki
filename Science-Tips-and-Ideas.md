@@ -27,3 +27,4 @@ In Machine learning context: Gaussian Processes (GP) are a generic supervised le
 
 * Kernel Cookbook
 http://www.cs.toronto.edu/~duvenaud/cookbook/index.html
+* Data science map: http://www.saedsayad.com/naive_bayesian.htm
