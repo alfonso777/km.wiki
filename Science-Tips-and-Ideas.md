@@ -15,4 +15,15 @@ http://www.scholarpedia.org/article/Entropy/connections_between_different_meanin
 
 
 * **Potential theory** is the study of harmonic functions.
-* 
+
+* **Bayesian Probability** is an interpretation of the concept of probability, in which, instead of frequency or propensity of some phenomenon, probability is interpreted as reasonable expectation[1] representing a state of knowledge[2] or as quantification of a personal belief.
+Comparison with Frequency based on: https://stats.stackexchange.com/questions/31867/bayesian-vs-frequentist-interpretations-of-probability
+
+* The **Naive Bayes Classifier** technique is based on the so-called Bayesian theorem and is particularly suited when the dimensionality of the inputs is high. Despite its simplicity, Naive Bayes can often outperform more sophisticated classification methods.
+It is a straightforward and powerful algorithm for the classification task. Even if we are working on a data set with millions of records with some attributes, it is suggested to try Naive Bayes approach. Naive Bayes classifier gives great results when we use it for textual data analysis, text classifications, etc.
+
+* **Gaussian process** (in statistics and probability theory) is a stochastic process (a collection of random variables indexed by time or space), such that every finite collection of those random variables has a multivariate normal distribution, i.e. every finite linear combination of them is normally distributed. 
+In Machine learning context: Gaussian Processes (GP) are a generic supervised learning method designed to solve regression and probabilistic classification problems. The advantages of Gaussian processes are: The prediction interpolates the observations (at least for regular kernels).
+
+* Kernel Cookbook
+http://www.cs.toronto.edu/~duvenaud/cookbook/index.html
