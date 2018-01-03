@@ -13,6 +13,8 @@ More about how they are related: http://spartanideas.msu.edu/2014/06/07/whose-en
 The Gibbs entropy of the equilibrium state Ω is proportional to the Shannon entropy 
 http://www.scholarpedia.org/article/Entropy/connections_between_different_meanings_of_entropy
 
+* The **principle of maximum entropy** states that the probability distribution which best represents the current state of knowledge is the one with largest entropy, in the context of precisely stated prior data (such as a proposition that expresses testable information).
+Another way of stating this: Take precisely stated prior data or testable information about a probability distribution function. Consider the set of all trial probability distributions that would encode the prior data. According to this principle, the distribution with maximal information entropy is the proper one.
 
 * **Potential theory** is the study of harmonic functions.
 
