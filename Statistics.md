@@ -1,3 +1,23 @@
+## R-squared and S in linear and non-linear regressions
+For linear models, the sums of the squared errors always add up in a specific manner: SS Regression + SS Error = SS Total. 
+
+This seems quite logical. The variability that the regression model accounts for plus the error variability add up to equal the total variability. Further, R-squared equals SS Regression / SS Total, which mathematically must produce a value between 0 and 100%.
+
+In nonlinear regression, SS Regression + SS Error does not equal SS Total! This completely invalidates R-squared for nonlinear models, which no longer has to be between 0 and 100%
+
+It's true that some software packages calculate R-squared for nonlinear regression. However, academic studies have shown that this approach is invalid. Using R-squared to evaluate nonlinear models will generally lead you astray. You don't want this! That's why Minitab doesn't offer R-squared for nonlinear regression.
+
+Instead, compare S values, and go with the smaller values.
+
+## Insight about multicolinearity
+On to your question. The results are certainly fishy in some way. You have high p-values for the two predictors but a pretty low p-value for the entire model. You also have a moderate R-squared of 44.5%. That R-squared is pretty good for the variables involved--just two predictors (with one being a lagged version) explaining nearly half the variance of something as complex as labor force participation.
+
+I can't determine the issue with certainty from this output but I do have several ideas.
+
+First, you may have highly multicollinear (i.e. highly correlated) predictors. Multicollinearity can reduce the significance of your predictors but not affect the model fit statistics like R-squared. In Minitab, the regression output displays a variance inflation factor (VIF) for each predictor to detect multicollinearity. Read my post on multicollinearity for more details.
+
+Additionally, if there is an overall trend that affects both the predictors and the response, this produces biased coefficient estimates. The mutual trend is a confounding variable that is not accounted for by the model (e.g. your model is under-specified). However, I think that condition generally increases the significance of both the predictors and the R-squared value. But, it's something to consider if there is a mutual trend for both sides of the equation. If this is the case, you'd need to use subject-area knowledge to correctly specify the model.
+
 ## Linear or Nonlinear Regression? That Is the Question.
 http://blog.minitab.com/blog/adventures-in-statistics-2/linear-or-nonlinear-regression-that-is-the-question
 
