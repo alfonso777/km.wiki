@@ -21,3 +21,21 @@ Adjacent residuals should not be correlated with each other (autocorrelation). I
 
 So, a random residual plot means a linear relationship between variables.
 The residuals should represent random error. Therefore, you should not be able to predict the values of the residuals.
+
+### What steps should be taken with regression with the residual plots are problematic?
+In general, you need to:
+1. Use subject-area knowledge to identify the cause of the problem.
+2. Re-specify your model to address that problem. 
+3. Check the residual plots to verify that the new model has fixed the problem.
+
+The first step is to determine what is causing the problem. Is it a missing predictor? A missing higher-order term to model curvature? Or is it heteroscedasticity (non-constant variance)? These will each tend to have a different appearance in the residual plots. A missing term will often show up as a pattern (see the second residuals vs fits plot in this post for an example). Heteroscedasticity looks like a fan shaped increased spread in the residuals.
+
+The corrective actions varies depending on what type of problem is exhibited in your residuals. For example, you can add any missing predictors or higher-order terms to the model. In Minitab, you can plot the residuals by other variables to see if the residuals are related to other variables, which can help you identify these missing terms.
+
+Fixing heteroscedasticity often entails changing the form of your variables in some manner. You can:
+
+* use [weighted regression](http://blog.minitab.com/blog/adventures-in-statistics-2/curing-heteroscedasticity-with-weighted-regression-in-minitab-statistical-software) to change the weight placed on each data point.
+* change the form of the predictors, often from a total to a rate (e.g. total number of accidents to accidents per a population size).
+* use a [Box-Cox transformation](http://blog.minitab.com/blog/statistics-and-quality-improvement/see-how-easily-you-can-do-a-box-cox-transformation-in-regression) to transform the response variable.
+
+To see an example of what heteroscedastic residuals look like, click the link for weighted regression.
