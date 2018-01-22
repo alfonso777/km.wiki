@@ -1,5 +1,7 @@
 ## What Are the Effects of Multicollinearity and When Can I Ignore Them?
 http://blog.minitab.com/blog/adventures-in-statistics-2/what-are-the-effects-of-multicollinearity-and-when-can-i-ignore-them
+While multicollinearity (correlations between the predictors) does cause specific problems, it doesn't affect the fit or the predictions of a model. If the predictions are more important to you than the estimating the effect of each predictor, you might not need to do anything
+
 
 ## Residual Plots for Regression Analysis
 Why? To start, let’s breakdown and define the 2 basic components of a valid regression model:
