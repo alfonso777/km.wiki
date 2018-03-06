@@ -47,4 +47,5 @@
     cd /home/cloudera/
     ./cloudera-manager
    ```
-
+ * Access via browser at:
+  `http://localhost:7180/`
