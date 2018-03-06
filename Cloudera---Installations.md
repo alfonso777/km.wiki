@@ -39,7 +39,7 @@
       - 18088     expose history server web interface
      ```
 * Testing installation
-  * Attach to the container:
+  * Your terminal will automatically attach to that of the container when you didn't use `-d` flag. But, if you need to attach to the container use:
     
    `docker attach <container_id>`, where `<container_id>` can be just first three letters. To see the container id use  `docker ps`   
   * Run cloudera manager:
