@@ -1,10 +1,10 @@
 ## Cloudera Docker
-* Objective: Installation of cloudera quickstart environment.
+* Objective: Installation of a cloudera quickstart environment.
 * References: 
   * https://hub.docker.com/r/cloudera/quickstart/
   * http://msoliman.me/2017/04/24/hadoop-inside-docker-the-easiest-way-in-5-minutes/
   * https://dzone.com/articles/docker-how-to-get-started-with-cloudera
-* Passos:
+* Steps:
   * Install docker: 
     
     ```sudo apt-get install docker.io```
