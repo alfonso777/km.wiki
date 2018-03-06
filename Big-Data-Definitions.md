@@ -8,6 +8,14 @@ It is a non-relational database that allows for low-latency, quick lookups in Ha
 Amazon S3 (Simple Storage Service) is a web service offered by Amazon Web Services (AWS). Amazon S3 provides storage through web services interfaces (REST, SOAP, and BitTorrent). 
 It is a scalable, high-speed, low-cost, web-based cloud storage service designed for online backup and archiving of data and application programs. S3 was designed with a minimal feature set and created to make web-scale computing easier for developers.
 
+#### Other NoSQL DBs
+* **Redis** 
+It is an open-source **in-memory database** project implementing a distributed, in-memory key-value store with optional durability. Redis supports different kinds of abstract data structures, such as strings, lists, maps, sets, sorted sets, hyperloglogs, bitmaps and spatial indexes.
+
+* **Cassandra** 
+It is a high-performance, extremely scalable, fault tolerant (i.e., no single point of failure), distributed non-relational database solution. Cassandra combines all the benefits of Google Bigtable and Amazon Dynamo to handle the types of database management needs that traditional RDBMS vendors cannot support. DataStax is the leading worldwide commercial provider of Cassandra products, services, support, and training.
+
+
 ### Hadoop Ecosystem
 * **Apache Hadoop**
 An open source platform that allows for the distributed processing of large data sets across clusters of computers using a simple programming model. It is designed to scale up from single servers to thousands of machines, each offering local computation and storage. The platform particularly suited to large volumes of unstructured data such as Facebook comments and Twitter tweets, email and instant messages, and security and application logs.
@@ -28,7 +36,7 @@ It is a software framework that serves as the compute layer of Hadoop. MapReduce
 * **YARN**: a resource manager for Hadoop 2. YARN is short for “Yet another resource negotiator”.
 
 * **Hive**
-It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language caled HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
+It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language called HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
 
 * **HiveQL (HQL)**: A SQL like query language for Hadoop used to execute MapReduce jobs on HDFS.
 
@@ -67,11 +75,6 @@ It is a centralized metadata management and sharing service for Apache Hadoop. I
 * **ZooKeeper**: 
 Allows Hadoop administrators to track and coordinate distributed applications.
 
-### Another NoSQL DBs
-* **Redis** 
-It is an open-source **in-memory database** project implementing a distributed, in-memory key-value store with optional durability. Redis supports different kinds of abstract data structures, such as strings, lists, maps, sets, sorted sets, hyperloglogs, bitmaps and spatial indexes.
 
-* **Cassandra** 
-It is a high-performance, extremely scalable, fault tolerant (i.e., no single point of failure), distributed non-relational database solution. Cassandra combines all the benefits of Google Bigtable and Amazon Dynamo to handle the types of database management needs that traditional RDBMS vendors cannot support. DataStax is the leading worldwide commercial provider of Cassandra products, services, support, and training.
 
 ### 
