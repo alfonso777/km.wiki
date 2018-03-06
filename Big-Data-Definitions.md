@@ -9,11 +9,32 @@ Amazon S3 (Simple Storage Service) is a web service offered by Amazon Web Servic
 It is a scalable, high-speed, low-cost, web-based cloud storage service designed for online backup and archiving of data and application programs. S3 was designed with a minimal feature set and created to make web-scale computing easier for developers.
 
 ### Hadoop Ecosystem
+* **Apache Hadoop**
+An open source platform that allows for the distributed processing of large data sets across clusters of computers using a simple programming model. It is designed to scale up from single servers to thousands of machines, each offering local computation and storage. The platform particularly suited to large volumes of unstructured data such as Facebook comments and Twitter tweets, email and instant messages, and security and application logs.
+
+* **Apache Spark**
+An open-source data analytics cluster computing framework, originally developed in the AMPLab at UC Berkeley. It is built on top of the Hadoop Distributed File System and has much faster performance compared to MapReduce. It provides high-level APIs in Scala, Python and Java.
+
+* **Storm**
+It is a distributed, real-time computation system for processing large volumes of high-velocity data. Storm is extremely fast and can process over a million records per second per node on a cluster of modest size. Enterprises harness this speed and combine it with other data-access applications in Hadoop to prevent undesirable events or to optimize positive outcomes.
+
 * **MapReduce**: 
 It is a software framework that serves as the compute layer of Hadoop. MapReduce jobs are divided into two (obviously named) parts. The “Map” function divides a query into multiple parts and processes data at the node level. The “Reduce” function aggregates the results of the “Map” function to determine the “answer” to the query.
 
+* **JobTracker**: the service within Hadoop which distributes MapReduce tasks to specific nodes in the cluster.
+
+* **NameNode**: the core of the HDFS file system. The NameNode maintains a record of all files stored on the Hadoop cluster.
+
+* **YARN**: a resource manager for Hadoop 2. YARN is short for “Yet another resource negotiator”.
+
 * **Hive**
 It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language caled HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
+
+* **HiveQL (HQL)**: A SQL like query language for Hadoop used to execute MapReduce jobs on HDFS.
+
+* **HUE**: A browser-based desktop interface for interacting with Hadoop.
+
+* **Impala**: An SQL query engine with massive parallel processing (MPP) power, running natively on the Apache Hadoop framework. It shares the same flexible file system (HDFS), metadata, resource management and security frameworks as used by other Hadoop ecosystem components.
 
 * **Pig**
 Pig Latin is a Hadoop-based language developed by Yahoo. It is relatively easy to learn and is adept at very deep, very long data pipelines (a limitation of SQL.)
@@ -43,8 +64,10 @@ It is a data serialization system that allows for encoding the schema of Hadoop 
 * **HCatalog**
 It is a centralized metadata management and sharing service for Apache Hadoop. It allows for a unified view of all data in Hadoop clusters and allows diverse tools, including Pig and Hive, to process any data elements without needing to know physically where in the cluster the data is stored.
 
+* **ZooKeeper**: 
+Allows Hadoop administrators to track and coordinate distributed applications.
 
-### NoSQL
+### Another NoSQL DBs
 * **Redis** 
 It is an open-source **in-memory database** project implementing a distributed, in-memory key-value store with optional durability. Redis supports different kinds of abstract data structures, such as strings, lists, maps, sets, sorted sets, hyperloglogs, bitmaps and spatial indexes.
 
