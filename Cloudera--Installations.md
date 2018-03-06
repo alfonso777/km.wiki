@@ -49,3 +49,10 @@
    ```
  * Access via browser at:
   `http://localhost:7180/`
+
+* Remarks:
+When there are problems with bad health, probably the cause is about NTP service. So, to solve this issue consult:
+  * http://community.cloudera.com/t5/Cloudera-Manager-Installation/How-do-I-resolve-clock-offset-issue/td-p/14602/page/2
+  * To install NTP: https://www.digitalocean.com/community/tutorials/how-to-set-up-time-synchronization-on-ubuntu-12-04
+  * https://weidongzhou.wordpress.com/2015/09/23/configurations-after-cdh-installation/
+
