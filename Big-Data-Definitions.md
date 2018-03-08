@@ -1,4 +1,17 @@
 ## Big Data Definitions
+### Architecture
+https://github.com/mspnp/architecture-center/blob/master/docs/guide/architecture-styles/big-data.md
+A big data architecture is designed to handle the ingestion, processing, and analysis of data that is too large or complex for traditional database systems.
+
+![](https://github.com/mspnp/architecture-center/raw/master/docs/guide/architecture-styles/images/big-data-logical.svg?sanitize=true)
+
+ Big data solutions typically involve one or more of the following types of workload:
+
+- Batch processing of big data sources at rest.
+- Real-time processing of big data in motion.
+- Interactive exploration of big data.
+- Predictive analytics and machine learning.
+
 ### Storage
 * **HDFS**
 The storage layer of Hadoop, is a distributed, scalable, Java-based file system adept at storing large volumes of unstructured data.
