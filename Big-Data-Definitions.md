@@ -1,5 +1,11 @@
 ## Big Data Definitions
+[Short Introduction to Realtime Analytics with Big Data: What, Why, How?](http://srinathsview.blogspot.com.br/2014/12/realtime-analytics-with-big-data-what.html)
+
+Following Picture Summaries different tools and requirements.
+![](https://qph.fs.quoracdn.net/main-qimg-9871d256b9971cfec4a49b5b8ab0777b)
+
 ### Architecture
+
 https://github.com/mspnp/architecture-center/blob/master/docs/guide/architecture-styles/big-data.md
 A big data architecture is designed to handle the ingestion, processing, and analysis of data that is too large or complex for traditional database systems.
 
@@ -28,7 +34,11 @@ hBase is a column family NoSQL database.  Its designed to read and write large c
 Amazon S3 (Simple Storage Service) is a web service offered by Amazon Web Services (AWS). Amazon S3 provides storage through web services interfaces (REST, SOAP, and BitTorrent). 
 It is a scalable, high-speed, low-cost, web-based cloud storage service designed for online backup and archiving of data and application programs. S3 was designed with a minimal feature set and created to make web-scale computing easier for developers.
 
+SQL on Hadoop, some ofthe most popular options include: Apache Hive, Cloudera Impala, Presto(Facebook), Shark, Apache Drill, EMC/Pivotal HAWQ, Big SQL by IBM, ApachePhoenix (for H Base), Apache Tajo.
+
 #### Other NoSQL DBs
+* **NoSQL** A type of database that breaks from traditional relational database management systems using SQL. Popular No SQL databases include Cassandra, riak, MongoDB, etc.
+
 * **Redis** 
 It is an open-source **in-memory database** project implementing a distributed, in-memory key-value store with optional durability. Redis supports different kinds of abstract data structures, such as strings, lists, maps, sets, sorted sets, hyperloglogs, bitmaps and spatial indexes.
 
@@ -100,8 +110,8 @@ It is a data serialization system that allows for encoding the schema of Hadoop 
 It is a centralized metadata management and sharing service for Apache Hadoop. It allows for a unified view of all data in Hadoop clusters and allows diverse tools, including Pig and Hive, to process any data elements without needing to know physically where in the cluster the data is stored.
 
 * **ZooKeeper**: 
-Allows Hadoop administrators to track and coordinate distributed applications.
+Allows Hadoop administrators to track and coordinate distributed applications. It is a tool for configuring and synchronizing Hadoop clusters.
 
 ### Search
-* **Solr** It is an elastic search tool.  It is used for document based searching into Text processing world . it indexes documents and provide you keyword search inside the document .  ElasticSearch is an extension of this technology with more advanced feature
+* **Solr** It is an elastic search tool and integrates well with Hadoop. It is used for document based searching into Text processing world . it indexes documents and provide you keyword search inside the document .  ElasticSearch is an extension of this technology with more advanced feature
  
