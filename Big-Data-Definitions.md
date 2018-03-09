@@ -19,8 +19,10 @@ http://bigdata.andreamostosi.name/
 ### Storage
 * **HDFS**
 The storage layer of Hadoop, is a distributed, scalable, Java-based file system adept at storing large volumes of unstructured data.
+
 * **HBase**
 It is a non-relational database that allows for low-latency, quick lookups in Hadoop. It adds transactional capabilities to Hadoop, allowing users to conduct updates, inserts and deletes. EBay and Facebook use HBase heavily.
+hBase is a column family NoSQL database.  Its designed to read and write large column family values based on an indexed and sharded key. It provides real-time read /write facility to the user. Data can be stored in key value pairs.
 
 * **Amazon S3** 
 Amazon S3 (Simple Storage Service) is a web service offered by Amazon Web Services (AWS). Amazon S3 provides storage through web services interfaces (REST, SOAP, and BitTorrent). 
@@ -55,6 +57,7 @@ It is a software framework that serves as the compute layer of Hadoop. MapReduce
 
 * **Hive**
 It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language called HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
+Gives non-programmers the ability to query and analyze data in Hadoop.  Is basically an abstraction layer on top of map-reduce and Tez.
 
 * **Hive vs. HBase**: They are both data stores for storing unstructured data. HBase is a NoSQL database used for real-time data streaming whereas Hive is not ideally a database but a mapreduce based SQL engine that runs on top of hadoop. Ideally comparing Hive vs. HBase might not be right because HBase is a database and Hive is a SQL engine for batch processing of big data. Instead of understanding Hive vs. HBase- what is the difference between Hive and HBase, let’s try to understand what hive and HBase do and when and how to use Hive and HBase together to build fault tolerant big data applications.
 
@@ -95,6 +98,6 @@ It is a centralized metadata management and sharing service for Apache Hadoop. I
 * **ZooKeeper**: 
 Allows Hadoop administrators to track and coordinate distributed applications.
 
-
-
-### 
+### Search
+* **Solr** It is an elastic search tool.  It searches for words within documents.
+ 
