@@ -13,6 +13,7 @@ A big data architecture is designed to handle the ingestion, processing, and ana
 - Predictive analytics and machine learning.
 
 ### Glossaries
+https://github.com/zenkay/bigdata-ecosystem
 http://bigdata.andreamostosi.name/
 
 ### Storage
