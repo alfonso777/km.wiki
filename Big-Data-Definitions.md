@@ -103,5 +103,5 @@ It is a centralized metadata management and sharing service for Apache Hadoop. I
 Allows Hadoop administrators to track and coordinate distributed applications.
 
 ### Search
-* **Solr** It is an elastic search tool.  It searches for words within documents.
+* **Solr** It is an elastic search tool.  It is used for document based searching into Text processing world . it indexes documents and provide you keyword search inside the document .  ElasticSearch is an extension of this technology with more advanced feature
  
