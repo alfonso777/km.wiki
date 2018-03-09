@@ -59,7 +59,11 @@ It is a software framework that serves as the compute layer of Hadoop. MapReduce
 It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language called HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
 Gives non-programmers the ability to query and analyze data in Hadoop.  Is basically an abstraction layer on top of map-reduce and Tez.
 
+Hive give relational access to data stored in Hadoop’s HDFS. So if you have huge data in HDFS and they are structured like tables in relational database then you can write SQL like queries to get results from data. This is also alternative to writing Java MapReduce that will take complex coding to get the same results than writing a SQL query. Usually data is processed by Pig, Spark etc and dump in HDFS and Hive is used to access results from that data using SQL
+
 * **Hive vs. HBase**: They are both data stores for storing unstructured data. HBase is a NoSQL database used for real-time data streaming whereas Hive is not ideally a database but a mapreduce based SQL engine that runs on top of hadoop. Ideally comparing Hive vs. HBase might not be right because HBase is a database and Hive is a SQL engine for batch processing of big data. Instead of understanding Hive vs. HBase- what is the difference between Hive and HBase, let’s try to understand what hive and HBase do and when and how to use Hive and HBase together to build fault tolerant big data applications.
+
+Hbase is NoSQL database for Hadoop. Hive can only access data in HDFS but it cannot modify data or insert new data. HBase provides very fast access to data in HDFS with write and updates.
 
 * **HiveQL (HQL)**: A SQL like query language for Hadoop used to execute MapReduce jobs on HDFS.
 
