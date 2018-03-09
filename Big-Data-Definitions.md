@@ -12,6 +12,9 @@ A big data architecture is designed to handle the ingestion, processing, and ana
 - Interactive exploration of big data.
 - Predictive analytics and machine learning.
 
+### Glossaries
+http://bigdata.andreamostosi.name/
+
 ### Storage
 * **HDFS**
 The storage layer of Hadoop, is a distributed, scalable, Java-based file system adept at storing large volumes of unstructured data.
