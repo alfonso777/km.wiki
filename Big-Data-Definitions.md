@@ -44,19 +44,36 @@ It is a software framework that serves as the compute layer of Hadoop. MapReduce
 * **YARN**: a resource manager for Hadoop 2. YARN is short for “Yet another resource negotiator”.
 
 
-### Storage
+### File system, Storage
 * **HDFS**
 The storage layer of Hadoop, is a distributed, scalable, Java-based file system adept at storing large volumes of unstructured data.
-
-* **HBase**
-It is a non-relational database that allows for low-latency, quick lookups in Hadoop. It adds transactional capabilities to Hadoop, allowing users to conduct updates, inserts and deletes. EBay and Facebook use HBase heavily.
-hBase is a column family NoSQL database.  Its designed to read and write large column family values based on an indexed and sharded key. It provides real-time read /write facility to the user. Data can be stored in key value pairs.
 
 * **Amazon S3** 
 Amazon S3 (Simple Storage Service) is a web service offered by Amazon Web Services (AWS). Amazon S3 provides storage through web services interfaces (REST, SOAP, and BitTorrent). 
 It is a scalable, high-speed, low-cost, web-based cloud storage service designed for online backup and archiving of data and application programs. S3 was designed with a minimal feature set and created to make web-scale computing easier for developers.
 
 SQL on Hadoop, some ofthe most popular options include: Apache Hive, Cloudera Impala, Presto(Facebook), Shark, Apache Drill, EMC/Pivotal HAWQ, Big SQL by IBM, ApachePhoenix (for H Base), Apache Tajo.
+
+### Data base, Data warehouse
+* **Hive**
+It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language called HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
+Gives non-programmers the ability to query and analyze data in Hadoop.  Is basically an abstraction layer on top of map-reduce and Tez.
+
+Hive give relational access to data stored in Hadoop’s HDFS. So if you have huge data in HDFS and they are structured like tables in relational database then you can write SQL like queries to get results from data. This is also alternative to writing Java MapReduce that will take complex coding to get the same results than writing a SQL query. Usually data is processed by Pig, Spark etc and dump in HDFS and Hive is used to access results from that data using SQL
+
+* **Hive vs. HBase**: They are both data stores for storing unstructured data. HBase is a NoSQL database used for real-time data streaming whereas Hive is not ideally a database but a mapreduce based SQL engine that runs on top of hadoop. Ideally comparing Hive vs. HBase might not be right because HBase is a database and Hive is a SQL engine for batch processing of big data. Instead of understanding Hive vs. HBase- what is the difference between Hive and HBase, let’s try to understand what hive and HBase do and when and how to use Hive and HBase together to build fault tolerant big data applications.
+
+* **HiveQL (HQL)**: A SQL like query language for Hadoop used to execute MapReduce jobs on HDFS.
+
+* **HUE**: A browser-based desktop interface for interacting with Hadoop.
+
+* **HBase**
+Hbase is NoSQL database for Hadoop. Hive can only access data in HDFS but it cannot modify data or insert new data. HBase provides very fast access to data in HDFS with write and updates.
+It is a non-relational database that allows for low-latency, quick lookups in Hadoop. It adds transactional capabilities to Hadoop, allowing users to conduct updates, inserts and deletes. EBay and Facebook use HBase heavily.
+hBase is a column family NoSQL database.  Its designed to read and write large column family values based on an indexed and sharded key. It provides real-time read /write facility to the user. Data can be stored in key value pairs.
+
+* **Impala**: An SQL query engine with massive parallel processing (MPP) power, running natively on the Apache Hadoop framework. It shares the same flexible file system (HDFS), metadata, resource management and security frameworks as used by other Hadoop ecosystem components.
+
 
 #### Other NoSQL DBs
 * **NoSQL** A type of database that breaks from traditional relational database management systems using SQL. Popular No SQL databases include Cassandra, riak, MongoDB, etc.
@@ -66,23 +83,6 @@ It is an open-source **in-memory database** project implementing a distributed, 
 
 * **Cassandra** 
 It is a high-performance, extremely scalable, fault tolerant (i.e., no single point of failure), distributed non-relational database solution. Cassandra combines all the benefits of Google Bigtable and Amazon Dynamo to handle the types of database management needs that traditional RDBMS vendors cannot support. DataStax is the leading worldwide commercial provider of Cassandra products, services, support, and training.
-
-* **Hive**
-It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language called HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
-Gives non-programmers the ability to query and analyze data in Hadoop.  Is basically an abstraction layer on top of map-reduce and Tez.
-
-Hive give relational access to data stored in Hadoop’s HDFS. So if you have huge data in HDFS and they are structured like tables in relational database then you can write SQL like queries to get results from data. This is also alternative to writing Java MapReduce that will take complex coding to get the same results than writing a SQL query. Usually data is processed by Pig, Spark etc and dump in HDFS and Hive is used to access results from that data using SQL
-
-* **Hive vs. HBase**: They are both data stores for storing unstructured data. HBase is a NoSQL database used for real-time data streaming whereas Hive is not ideally a database but a mapreduce based SQL engine that runs on top of hadoop. Ideally comparing Hive vs. HBase might not be right because HBase is a database and Hive is a SQL engine for batch processing of big data. Instead of understanding Hive vs. HBase- what is the difference between Hive and HBase, let’s try to understand what hive and HBase do and when and how to use Hive and HBase together to build fault tolerant big data applications.
-
-Hbase is NoSQL database for Hadoop. Hive can only access data in HDFS but it cannot modify data or insert new data. HBase provides very fast access to data in HDFS with write and updates.
-
-* **HiveQL (HQL)**: A SQL like query language for Hadoop used to execute MapReduce jobs on HDFS.
-
-* **HUE**: A browser-based desktop interface for interacting with Hadoop.
-
-* **Impala**: An SQL query engine with massive parallel processing (MPP) power, running natively on the Apache Hadoop framework. It shares the same flexible file system (HDFS), metadata, resource management and security frameworks as used by other Hadoop ecosystem components.
-
 
 ### ETL, ELT, Data Ingestion
 * **Flume**
@@ -105,7 +105,6 @@ It is a centralized metadata management and sharing service for Apache Hadoop. I
 ### Streamming
 * **Kafka**
 It is a distributed messaging system which can be used as a pub/sub model for data ingest, including streaming.
-
 
 
 ### Management, Workflow, Scheduling and Monitoring
