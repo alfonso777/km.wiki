@@ -22,6 +22,28 @@ A big data architecture is designed to handle the ingestion, processing, and ana
 https://github.com/zenkay/bigdata-ecosystem
 http://bigdata.andreamostosi.name/
 
+
+
+### Hadoop Ecosystem
+* **Apache Hadoop**
+An open source platform that allows for the distributed processing of large data sets across clusters of computers using a simple programming model. It is designed to scale up from single servers to thousands of machines, each offering local computation and storage. The platform particularly suited to large volumes of unstructured data such as Facebook comments and Twitter tweets, email and instant messages, and security and application logs.
+
+* **Apache Spark**
+An open-source data analytics cluster computing framework, originally developed in the AMPLab at UC Berkeley. It is built on top of the Hadoop Distributed File System and has much faster performance compared to MapReduce. It provides high-level APIs in Scala, Python and Java.
+
+* **Storm**
+It is a distributed, real-time computation system for processing large volumes of high-velocity data. Storm is extremely fast and can process over a million records per second per node on a cluster of modest size. Enterprises harness this speed and combine it with other data-access applications in Hadoop to prevent undesirable events or to optimize positive outcomes.
+
+* **MapReduce**: 
+It is a software framework that serves as the compute layer of Hadoop. MapReduce jobs are divided into two (obviously named) parts. The “Map” function divides a query into multiple parts and processes data at the node level. The “Reduce” function aggregates the results of the “Map” function to determine the “answer” to the query.
+
+* **JobTracker**: the service within Hadoop which distributes MapReduce tasks to specific nodes in the cluster.
+
+* **NameNode**: the core of the HDFS file system. The NameNode maintains a record of all files stored on the Hadoop cluster.
+
+* **YARN**: a resource manager for Hadoop 2. YARN is short for “Yet another resource negotiator”.
+
+
 ### Storage
 * **HDFS**
 The storage layer of Hadoop, is a distributed, scalable, Java-based file system adept at storing large volumes of unstructured data.
@@ -45,26 +67,6 @@ It is an open-source **in-memory database** project implementing a distributed, 
 * **Cassandra** 
 It is a high-performance, extremely scalable, fault tolerant (i.e., no single point of failure), distributed non-relational database solution. Cassandra combines all the benefits of Google Bigtable and Amazon Dynamo to handle the types of database management needs that traditional RDBMS vendors cannot support. DataStax is the leading worldwide commercial provider of Cassandra products, services, support, and training.
 
-
-### Hadoop Ecosystem
-* **Apache Hadoop**
-An open source platform that allows for the distributed processing of large data sets across clusters of computers using a simple programming model. It is designed to scale up from single servers to thousands of machines, each offering local computation and storage. The platform particularly suited to large volumes of unstructured data such as Facebook comments and Twitter tweets, email and instant messages, and security and application logs.
-
-* **Apache Spark**
-An open-source data analytics cluster computing framework, originally developed in the AMPLab at UC Berkeley. It is built on top of the Hadoop Distributed File System and has much faster performance compared to MapReduce. It provides high-level APIs in Scala, Python and Java.
-
-* **Storm**
-It is a distributed, real-time computation system for processing large volumes of high-velocity data. Storm is extremely fast and can process over a million records per second per node on a cluster of modest size. Enterprises harness this speed and combine it with other data-access applications in Hadoop to prevent undesirable events or to optimize positive outcomes.
-
-* **MapReduce**: 
-It is a software framework that serves as the compute layer of Hadoop. MapReduce jobs are divided into two (obviously named) parts. The “Map” function divides a query into multiple parts and processes data at the node level. The “Reduce” function aggregates the results of the “Map” function to determine the “answer” to the query.
-
-* **JobTracker**: the service within Hadoop which distributes MapReduce tasks to specific nodes in the cluster.
-
-* **NameNode**: the core of the HDFS file system. The NameNode maintains a record of all files stored on the Hadoop cluster.
-
-* **YARN**: a resource manager for Hadoop 2. YARN is short for “Yet another resource negotiator”.
-
 * **Hive**
 It is a Hadoop-based data warehousing-like framework originally developed by Facebook. It allows users to write queries in a SQL-like language called HiveQL, which are then converted to MapReduce. This allows SQL programmers with no MapReduce experience to use the warehouse and makes it easier to integrate with business intelligence and visualization tools such as Microstrategy, Tableau, Revolutions Analytics, etc.
 Gives non-programmers the ability to query and analyze data in Hadoop.  Is basically an abstraction layer on top of map-reduce and Tez.
@@ -81,18 +83,8 @@ Hbase is NoSQL database for Hadoop. Hive can only access data in HDFS but it can
 
 * **Impala**: An SQL query engine with massive parallel processing (MPP) power, running natively on the Apache Hadoop framework. It shares the same flexible file system (HDFS), metadata, resource management and security frameworks as used by other Hadoop ecosystem components.
 
-* **Pig**
-Pig Latin is a Hadoop-based language developed by Yahoo. It is relatively easy to learn and is adept at very deep, very long data pipelines (a limitation of SQL.)
 
-* **Oozie**
-It is a workflow processing system that lets users define a series of jobs written in multiple languages – such as Map Reduce, Pig and Hive -- then intelligently link them to one another. Oozie allows users to specify, for example, that a particular query is only to be initiated after specified previous jobs on which it relies for data are completed.
-
-* **Mahout**
-It is a data mining library. It takes the most popular data mining algorithms for performing clustering, regression testing and statistical modeling and implements them using the Map Reduce model.
-
-* **Kafka**
-It is a distributed messaging system which can be used as a pub/sub model for data ingest, including streaming.
-
+### ETL, ELT, Data Ingestion
 * **Flume**
 It was the main tool previously to ingest flat files, csv, etc, but has fallen out of favour and is often being replaced with HDF/NiFi now.
 
@@ -100,19 +92,40 @@ It was the main tool previously to ingest flat files, csv, etc, but has fallen o
 It is primarily used to move data from an existing RDBMS to Hadoop (or vice versa). 
 Sqoop is a connectivity tool for moving data from non-Hadoop data stores – such as relational databases and data warehouses – into Hadoop. It allows users to specify the target location inside of Hadoop and instruct Sqoop to move data from Oracle, Teradata or other relational databases to the target.
 
-* **Ambari**
-It is a web-based set of tools for deploying, administering and monitoring Apache Hadoop clusters. It's development is being led by engineers from Hortonworoks, which include Ambari in its Hortonworks Data Platform.
+* **Pig**
+Pig Latin is a Hadoop-based language developed by Yahoo. It is relatively easy to learn and is adept at very deep, very long data pipelines (a limitation of SQL.)
 
 * **HCatalog**
 It is a centralized metadata management and sharing service for Apache Hadoop. It allows for a unified view of all data in Hadoop clusters and allows diverse tools, including Pig and Hive, to process any data elements without needing to know physically where in the cluster the data is stored.
 
+* **Nifi**
+
+* **AWS Glue**
+
+### Streamming
+* **Kafka**
+It is a distributed messaging system which can be used as a pub/sub model for data ingest, including streaming.
+
+
+
+### Management, Workflow, Scheduling and Monitoring
+* **Oozie**
+It is a workflow processing system that lets users define a series of jobs written in multiple languages – such as Map Reduce, Pig and Hive -- then intelligently link them to one another. Oozie allows users to specify, for example, that a particular query is only to be initiated after specified previous jobs on which it relies for data are completed.
+
 * **ZooKeeper**: 
 Allows Hadoop administrators to track and coordinate distributed applications. It is a tool for configuring and synchronizing Hadoop clusters.
+
+* **Ambari**
+It is a web-based set of tools for deploying, administering and monitoring Apache Hadoop clusters. It's development is being led by engineers from Hortonworoks, which include Ambari in its Hortonworks Data Platform.
+
+### Data Mining
+* **Mahout**
+It is a data mining library. It takes the most popular data mining algorithms for performing clustering, regression testing and statistical modeling and implements them using the Map Reduce model.
 
 ### Search
 * **Solr** It is an elastic search tool and integrates well with Hadoop. It is used for document based searching into Text processing world . it indexes documents and provide you keyword search inside the document .  ElasticSearch is an extension of this technology with more advanced feature
  
-### Format
+### Formats
 * **Avro**
 It is a data serialization system that allows for encoding the schema of Hadoop files. It is adept at parsing data and performing removed procedure calls. It is a row-based storage format for Hadoop.
 
