@@ -130,6 +130,8 @@ It is a data mining library. It takes the most popular data mining algorithms fo
 ### Search
 * **Solr** It is an elastic search tool and integrates well with Hadoop. It is used for document based searching into Text processing world . it indexes documents and provide you keyword search inside the document .  ElasticSearch is an extension of this technology with more advanced feature
  
+* **Elastic Search**
+
 ### Formats
 * **Avro**
 It is a data serialization system that allows for encoding the schema of Hadoop files. It is adept at parsing data and performing removed procedure calls. It is a row-based storage format for Hadoop.
