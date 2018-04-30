@@ -37,6 +37,8 @@ It is a software framework that serves as the compute layer of Hadoop. MapReduce
 
 * **YARN**: a resource manager for Hadoop 2. YARN is short for “Yet another resource negotiator”.
 
+* **Tez**
+
 * * **Apache Spark**
 An open-source data analytics cluster computing framework, originally developed in the AMPLab at UC Berkeley. It is built on top of the Hadoop Distributed File System and has much faster performance compared to MapReduce. It provides high-level APIs in Scala, Python and Java.
 
@@ -149,6 +151,24 @@ It is a column-based storage format for Hadoop, that is, it can be used in any  
 * **AWS Lambda**
 
 * **Presto**
+
+## Security
+* **Sentry**:
+* **Ranger**: 
+* **Kerberos**: 
+* **SASL**: Simple Authentication and Security Layer (SASL) is a framework for authentication and data security in Internet protocols. It decouples authentication mechanisms from application protocols, in theory allowing any authentication mechanism supported by SASL to be used in any application protocol that uses SASL.
+* **NOSASL**: 
+For example, setting NOSASL in Hive:
+Because hive server 2 default option is SASL mode.
+```XML
+<!-- in conf/hive-site.xml, change configuration restart hive server -->
+<configuration>
+  <property>
+    <name>hive.exec.authentication</name>
+    <value>NOSASL</value>
+  </property>
+</configuration>
+```
 
 ## Platforms, 
 * **AWS EMR**
