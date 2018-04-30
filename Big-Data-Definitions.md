@@ -123,6 +123,10 @@ Allows Hadoop administrators to track and coordinate distributed applications. I
 * **Ambari**
 It is a web-based set of tools for deploying, administering and monitoring Apache Hadoop clusters. It's development is being led by engineers from Hortonworoks, which include Ambari in its Hortonworks Data Platform.
 
+* **Azkaban **
+
+* **Airflow**
+ 
 ### Data Mining
 * **Mahout**
 It is a data mining library. It takes the most popular data mining algorithms for performing clustering, regression testing and statistical modeling and implements them using the Map Reduce model.
@@ -144,5 +148,10 @@ It is a column-based storage format for Hadoop, that is, it can be used in any  
 
 * **AWS Lambda**
 
-* **AWS EMR**
 * **Presto**
+
+## Platforms, 
+* **AWS EMR**
+* **Cloudera**
+* **MapR**
+* **Hortonworks**
