@@ -39,7 +39,7 @@ It is a software framework that serves as the compute layer of Hadoop. MapReduce
 
 * **Tez**
 
-* * **Apache Spark**
+* **Apache Spark**
 An open-source data analytics cluster computing framework, originally developed in the AMPLab at UC Berkeley. It is built on top of the Hadoop Distributed File System and has much faster performance compared to MapReduce. It provides high-level APIs in Scala, Python and Java.
 
 * **Apache Flink**
@@ -125,10 +125,11 @@ Allows Hadoop administrators to track and coordinate distributed applications. I
 * **Ambari**
 It is a web-based set of tools for deploying, administering and monitoring Apache Hadoop clusters. It's development is being led by engineers from Hortonworoks, which include Ambari in its Hortonworks Data Platform.
 
-**Falcon **
+* **Falcon **
 It's a scheduling and execution engine for HDP components like Hive, Spark, hdfs distcp, Sqoop to move data around and/or process data along the way. In a way Falcon is a much improved Oozie.
 
 -metadata of Falcon dataflows is actually sinked to Atlas through Kafka topics so Atlas knows about Falcon metadata too and Atlas can include Falcon processes and its resulting meta objects (tables, hdfs folders, flows) into its lineage graphs.
+
 * **Azkaban **
 
 * **Airflow**
