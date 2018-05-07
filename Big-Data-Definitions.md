@@ -125,6 +125,10 @@ Allows Hadoop administrators to track and coordinate distributed applications. I
 * **Ambari**
 It is a web-based set of tools for deploying, administering and monitoring Apache Hadoop clusters. It's development is being led by engineers from Hortonworoks, which include Ambari in its Hortonworks Data Platform.
 
+**Falcon **
+It's a scheduling and execution engine for HDP components like Hive, Spark, hdfs distcp, Sqoop to move data around and/or process data along the way. In a way Falcon is a much improved Oozie.
+
+-metadata of Falcon dataflows is actually sinked to Atlas through Kafka topics so Atlas knows about Falcon metadata too and Atlas can include Falcon processes and its resulting meta objects (tables, hdfs folders, flows) into its lineage graphs.
 * **Azkaban **
 
 * **Airflow**
@@ -152,7 +156,15 @@ It is a column-based storage format for Hadoop, that is, it can be used in any  
 
 * **Presto**
 
-## Security
+## Security and Governance
+* **Atlas**
+It's Like an 'atlas' to almost all of the metadata that is around in HDP like Hive metastore, Falcon repo, Kafka topics, Hbase table etc. This single view on metadata makes for some powerfull searching capabilities on top of that with full text search (based on solr).
+ Since Atlas has this comprehensive view on metadata it is also capable of providing insight in lineage, so it can tell by combining Hive DDL's what table was the source for another table.
+
+ Another core feature is that you assign tags to all metadata entities on Atlas. So you can say that column B in Hive table Y holds sensitive data by assigning a 'PII' tag to it. But a hdfs folder can also be assigned a 'PII' tag or a CF from Hbase. From there you can create tag based policies from Ranger to manage access to anything 'PII' tagged in Atlas. 
+
+* **Cloudera Navigator**
+
 * **Sentry**:
 * **Ranger**: 
 * **Kerberos**: 
