@@ -13,39 +13,27 @@
   * Some lectures:
     * https://github.com/soodoku/data-science
     * http://emanueledellavalle.org/teaching/big-data-analytics-and-data-science-q2-2018/
+
 ### Books
-#### Data Science Introduction
+#### Data Science and Data analysis introduction:
  * Head First Data Analysis
- * The Art of Data Science (Es práctico, guiado y direccionado más para análisis)
-  http://bedford-computing.co.uk/learning/wp-content/uploads/2016/09/artofdatascience.pdf
+ * [The Art of Data Science (It's pragmatic guide and oriented to data analysis)](http://bedford-computing.co.uk/learning/wp-content/uploads/2016/09/artofdatascience.pdf)
  * Data Science for Business
- * Introducing Data Science - Big Data, Machine Learning and more
-https://github.com/raja17021998/data-science-books/blob/master/Introducing%20Data%20Science%20-%20Big%20Data%2C%20Machine%20Learning%20and%20more%2C%20using%20Python%20tools%202016%20Manning.pdf
- * Data Science in Production
- https://leanpub.com/ProductionDataScience/
+ * [Introducing Data Science - Big Data, Machine Learning and more ...](https://github.com/raja17021998/data-science-books/blob/master/Introducing%20Data%20Science%20-%20Big%20Data%2C%20Machine%20Learning%20and%20more%2C%20using%20Python%20tools%202016%20Manning.pdf)
+ * [Data Science in Production](https://leanpub.com/ProductionDataScience/)
 
 ### Data Visualization
-  * Data Visualization in Review: Summary
-    https://www.idrc.ca/sites/default/files/sp/Documents%20EN/data-visualization-in-review-summary-report.pdf
-    Learning Dashboards: an Overview and Future Research Opportunities
-    https://core.ac.uk/download/pdf/34593851.pdf
+  * [Data Visualization in Review: Summary](https://www.idrc.ca/sites/default/files/sp/Documents%20EN/data-visualization-in-review-summary-report.pdf
+  * [Learning Dashboards: an Overview and Future Research Opportunities](https://core.ac.uk/download/pdf/34593851.pdf)
   * Dashboards and charts tools: Power BI, Qlikview, Tableau, microstrategy, Looker, Google Data Studio, etc
     Shiny (R), plotly, D3, etc
-  * Effective Data Visualization Do's and Don’ts
-    https://blog.asug.com/hubfs/2019%20AC%20Slide%20Decks%20Wednesday/ASUG82597%20-%20Effective%20Data%20Visualization%20Dos%20and%20Don%27ts.pdf
-  * Functional Visualization Vs Artistic Dashboarding
-    https://uxplanet.org/functional-visualization-vs-artistic-dashboarding-8764cc117aa9
-  * Designing and Building Dashboards: The Ultimate Guide to Data Visualizations, Part 1
-    https://www.geckoboard.com/blog/designing-and-building-dashboards-the-ultimate-guide-to-data-visualizations-part-1/
-  * Designing and Building Dashboards: The Ultimate Guide to Data Visualizations, Part 2
-    https://www.geckoboard.com/blog/designing-and-building-dashboards-the-ultimate-guide-to-data-visualizations-part-2/
-  * Designing a Data Visualization Dashboard Like It was a Game
-    https://medium.com/nightingale/designing-a-data-visualization-dashboard-like-it-was-a-game-b347858c1bce
-  * Using the Right Visualizations
-    https://www.logianalytics.com/dashboarddesignguide/using-the-right-visualizations/
-  * Standards IBCS to reports
-    https://www.ibcs.com/standards
-
+  * [Effective Data Visualization Do's and Don’ts](https://blog.asug.com/hubfs/2019%20AC%20Slide%20Decks%20Wednesday/ASUG82597%20-%20Effective%20Data%20Visualization%20Dos%20and%20Don%27ts.pdf)
+  * [Functional Visualization Vs Artistic Dashboarding](https://uxplanet.org/functional-visualization-vs-artistic-dashboarding-8764cc117aa9)
+  * [Designing and Building Dashboards: The Ultimate Guide to Data Visualizations, Part 1](https://www.geckoboard.com/blog/designing-and-building-dashboards-the-ultimate-guide-to-data-visualizations-part-1/)
+  * [Designing and Building Dashboards: The Ultimate Guide to Data Visualizations, Part 2](https://www.geckoboard.com/blog/designing-and-building-dashboards-the-ultimate-guide-to-data-visualizations-part-2/)
+  * [Designing a Data Visualization Dashboard Like It was a Game](https://medium.com/nightingale/designing-a-data-visualization-dashboard-like-it-was-a-game-b347858c1bce)
+  * [Using the Right Visualizations](https://www.logianalytics.com/dashboarddesignguide/using-the-right-visualizations/)
+  * [Standards IBCS to reports](https://www.ibcs.com/standards)
 
 ### Cloud
  * GCP
@@ -53,43 +41,27 @@ https://github.com/raja17021998/data-science-books/blob/master/Introducing%20Dat
  * Azure
 
 ### Software Engineering and DevOps:
-* The Emerging Role of Data Scientists on Software Development Teams
-https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/MSR-TR-2015-30.pdf
-* The Data Science Workflow
-https://towardsdatascience.com/the-data-science-workflow-43859db0415
-* What is Data Engineering: Explaining the Data Pipeline, Data Warehouse, and Data Engineer Role
-https://www.altexsoft.com/blog/datascience/what-is-data-engineering-explaining-data-pipeline-data-warehouse-and-data-engineer-role/
-* How To Build, Train, Test, And Deploy A Machine Learning Model
-https://aibusiness.com/how-to-build-train-test-and-deploy-a-machine-learning-model/
-* Production Data Science
-https://towardsdatascience.com/production-data-science-3a42dee5208
-* 7 Steps to Go From Data Science to Data Ops
-https://medium.com/@ODSC/7-steps-to-go-from-data-science-to-data-ops-3eb3e97fda25
-* Continuous Delivery for Machine Learning
-https://martinfowler.com/articles/cd4ml.html
-* Why you really don’t need production data for Test and Dev
-https://www.privitar.com/listing/why-you-really-dont-need-production-data-for-test-and-dev
+* [The Emerging Role of Data Scientists on Software Development Teams](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/MSR-TR-2015-30.pdf)
+* [The Data Science Workflow](https://towardsdatascience.com/the-data-science-workflow-43859db0415)
+* [What is Data Engineering: Explaining the Data Pipeline, Data Warehouse, and Data Engineer Role](https://www.altexsoft.com/blog/datascience/what-is-data-engineering-explaining-data-pipeline-data-warehouse-and-data-engineer-role/)
+* [How To Build, Train, Test, And Deploy A Machine Learning Model](https://aibusiness.com/how-to-build-train-test-and-deploy-a-machine-learning-model/)
+* [Production Data Science](https://towardsdatascience.com/production-data-science-3a42dee5208)
+* [7 Steps to Go From Data Science to Data Ops](https://medium.com/@ODSC/7-steps-to-go-from-data-science-to-data-ops-3eb3e97fda25)
+* [Continuous Delivery for Machine Learning](https://martinfowler.com/articles/cd4ml.html)
+* [Why you really don’t need production data for Test and Dev](https://www.privitar.com/listing/why-you-really-dont-need-production-data-for-test-and-dev)
 
 ### Architecture
-* Rendezvous Architecture for Data Science in Production
-https://towardsdatascience.com/rendezvous-architecture-for-data-science-in-production-79c4d48f12b
+* [Rendezvous Architecture for Data Science in Production](https://towardsdatascience.com/rendezvous-architecture-for-data-science-in-production-79c4d48f12b)
 
 
-### More topics:
-* The future of data warehousing
-https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/71495
-* Agile for data science teams
-https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/69632
-* Analytics maturity: Industry trends and financial impacts
-https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/70353
-* Data governance: A big job that's getting bigger
-https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/69500
-* Managing data science in the enterprise
-https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/68930
-* Managing risk in machine learning
-https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/71496
-* In Machine Learning, What is Better: More Data or better Algorithms
-https://www.kdnuggets.com/2015/06/machine-learning-more-data-better-algorithms.html
-* Mentiras, mentiras cabeludas e "big data"
-https://guilhermejacob.github.io/2019/12/meng2018/
+### More topics
+* [The future of data warehousing](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/71495)
+* [Agile for data science teams](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/69632)
+* [Analytics maturity: Industry trends and financial impacts](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/70353)
+* [Data governance: A big job that's getting bigger](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/69500)
+* [Managing data science in the enterprise](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/68930)
+* [Managing risk in machine learning](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/71496)
+* [In Machine Learning, What is Better: More Data or better Algorithms](https://www.kdnuggets.com/2015/06/machine-learning-more-data-better-algorithms.html)
+* [Mentiras, mentiras cabeludas e "big data"](https://guilhermejacob.github.io/2019/12/meng2018/)
+
 
