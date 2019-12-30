@@ -1,29 +1,18 @@
 ## Data Science introduction with some big data concepts:
 ### Overview:
-  * Data Science Applications & Use Cases:
-  http://indico.ictp.it/event/7658/session/10/contribution/58/material/slides/0.pdf
-  * Concepts including IoT:
-  https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Diego%20Kuonen%20-%20Internet%20of%20Things.pdf
-  * Diferencias BIg data, data science e análisis de datos:
-  https://www.whizlabs.com/blog/data-science-vs-big-data-vs-data-analytics/
-  * Five cornerstones of using big data to make business decisions
- https://www.itransition.com/blog/five-cornerstones-of-using-big-data-to-make-business-decisions
-  * Diferencias ML, AI y deep learning
-  https://www.datasciencecentral.com/profiles/blogs/difference-between-machine-learning-data-science-ai-deep-learning
-  * Artificial Intelligence: The Cornerstone of Big Data:
-  https://dzone.com/articles/ai-the-cornerstone-of-big-data
-  * [Everything a Data Scientist Should Know About Data Management|
-  https://towardsdatascience.com/everything-a-data-scientist-should-know-about-data-management-6877788c6a42]
-  * FSO’s Data Innovation Strategy
-  https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Bertrand%20Loison%20-%20Data%20Innovation%20Strategy.pdf
-  * "Desarrollo del Curso Introductorio: Explorando Big Data a Través de Ejercicios Prácticos”
-  https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/435/1/ZACTE40.pdf
+  * [Data Science Applications & Use Cases](http://indico.ictp.it/event/7658/session/10/contribution/58/material/slides/0.pdf)
+  * [Concepts including IoT](https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Diego%20Kuonen%20-%20Internet%20of%20Things.pdf)
+  * [Diferencias BIg data, data science e análisis de datos](https://www.whizlabs.com/blog/data-science-vs-big-data-vs-data-analytics/)
+  * [Five cornerstones of using big data to make business decisions](https://www.itransition.com/blog/five-cornerstones-of-using-big-data-to-make-business-decisions)
+  * [ML, AI y deep learning differences](https://www.datasciencecentral.com/profiles/blogs/difference-between-machine-learning-data-science-ai-deep-learning)
+  * [Artificial Intelligence: The Cornerstone of Big Data](https://dzone.com/articles/ai-the-cornerstone-of-big-data)
+  * [Everything a Data Scientist Should Know About Data Management](https://towardsdatascience.com/everything-a-data-scientist-should-know-about-data-management-6877788c6a42)
+  * [FSO’s Data Innovation Strategy](https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Bertrand%20Loison%20-%20Data%20Innovation%20Strategy.pdf)
+  * ["Desarrollo del Curso Introductorio: Explorando Big Data a Través de Ejercicios Prácticos”](https://cimat.repositorioinstitucional.mx/jspui/bitstream/1008/435/1/ZACTE40.pdf)
+  * [White book: Bigdata The definitive guide to the revolution in business analytics](https://www.fujitsu.com/no/Images/WhiteBookofBigData.pdf)
   * Some lectures:
-  https://github.com/soodoku/data-science
-  http://emanueledellavalle.org/teaching/big-data-analytics-and-data-science-q2-2018/
-  * White book: Bigdata The definitive guide to the revolution in business analytics 
-  https://www.fujitsu.com/no/Images/WhiteBookofBigData.pdf
-
+    * https://github.com/soodoku/data-science
+    * http://emanueledellavalle.org/teaching/big-data-analytics-and-data-science-q2-2018/
 ### Books
 #### Data Science Introduction
  * Head First Data Analysis
