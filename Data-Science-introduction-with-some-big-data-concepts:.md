@@ -23,7 +23,7 @@
  * [Data Science in Production](https://leanpub.com/ProductionDataScience/)
 
 ### Data Visualization
-  * [Data Visualization in Review: Summary](https://www.idrc.ca/sites/default/files/sp/Documents%20EN/data-visualization-in-review-summary-report.pdf
+  * [Data Visualization in Review: Summary](https://www.idrc.ca/sites/default/files/sp/Documents%20EN/data-visualization-in-review-summary-report.pdf)
   * [Learning Dashboards: an Overview and Future Research Opportunities](https://core.ac.uk/download/pdf/34593851.pdf)
   * Dashboards and charts tools: Power BI, Qlikview, Tableau, microstrategy, Looker, Google Data Studio, etc
     Shiny (R), plotly, D3, etc
@@ -55,6 +55,7 @@
 
 
 ### More topics
+* [What is the difference between web scraping and crawling?](https://blog.apify.com/what-is-web-scraping-1b548f8d6ac1)
 * [The future of data warehousing](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/71495)
 * [Agile for data science teams](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/69632)
 * [Analytics maturity: Industry trends and financial impacts](https://conferences.oreilly.com/strata/strata-ny-2018/public/schedule/detail/70353)
