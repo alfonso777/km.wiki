@@ -1,3 +1,1 @@
-Victoriano Alfonso Phocco Diaz
-***
-Big Data Specialist
+Victoriano Alfonso Phocco Diaz / Big Data Specialist
