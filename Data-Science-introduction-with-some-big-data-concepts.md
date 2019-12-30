@@ -1,5 +1,5 @@
-## Data Science introduction with some big data concepts:
-### Overview:
+## Data Science introduction with big data concepts
+### Overview
   * [Data Science Applications & Use Cases](http://indico.ictp.it/event/7658/session/10/contribution/58/material/slides/0.pdf)
   * [Concepts including IoT](https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Diego%20Kuonen%20-%20Internet%20of%20Things.pdf)
   * [Diferencias BIg data, data science e análisis de datos](https://www.whizlabs.com/blog/data-science-vs-big-data-vs-data-analytics/)
