@@ -2,9 +2,9 @@
 ### Overview
   * [Data Science Applications & Use Cases](http://indico.ictp.it/event/7658/session/10/contribution/58/material/slides/0.pdf)
   * [Concepts including IoT](https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Diego%20Kuonen%20-%20Internet%20of%20Things.pdf)
-  * [Diferencias BIg data, data science e análisis de datos](https://www.whizlabs.com/blog/data-science-vs-big-data-vs-data-analytics/)
+  * [Big data, data science and data analysis differences](https://www.whizlabs.com/blog/data-science-vs-big-data-vs-data-analytics/)
   * [Five cornerstones of using big data to make business decisions](https://www.itransition.com/blog/five-cornerstones-of-using-big-data-to-make-business-decisions)
-  * [ML, AI y deep learning differences](https://www.datasciencecentral.com/profiles/blogs/difference-between-machine-learning-data-science-ai-deep-learning)
+  * [ML, AI and Deep Learning differences](https://www.datasciencecentral.com/profiles/blogs/difference-between-machine-learning-data-science-ai-deep-learning)
   * [Artificial Intelligence: The Cornerstone of Big Data](https://dzone.com/articles/ai-the-cornerstone-of-big-data)
   * [Everything a Data Scientist Should Know About Data Management](https://towardsdatascience.com/everything-a-data-scientist-should-know-about-data-management-6877788c6a42)
   * [FSO’s Data Innovation Strategy](https://unstats.un.org/unsd/bigdata/conferences/2019/presentations/seminar/day1/Bertrand%20Loison%20-%20Data%20Innovation%20Strategy.pdf)
@@ -16,17 +16,16 @@
 
 ### Books
 #### Data Science and Data analysis introduction:
- * Head First Data Analysis
+ * [Head First Data Analysis](https://github.com/abhinavkorpal/head_first_series_books/blob/master/Head.First.Data.Analysis.Aug.2009.pdf)
  * [The Art of Data Science (It's pragmatic guide and oriented to data analysis)](http://bedford-computing.co.uk/learning/wp-content/uploads/2016/09/artofdatascience.pdf)
- * Data Science for Business
+ * [Data Science for Business](https://github.com/lhduc94/IT-Ebooks/blob/master/Data%20Science%20for%20Business.pdf)
  * [Introducing Data Science - Big Data, Machine Learning and more ...](https://github.com/raja17021998/data-science-books/blob/master/Introducing%20Data%20Science%20-%20Big%20Data%2C%20Machine%20Learning%20and%20more%2C%20using%20Python%20tools%202016%20Manning.pdf)
  * [Data Science in Production](https://leanpub.com/ProductionDataScience/)
 
 ### Data Visualization
   * [Data Visualization in Review: Summary](https://www.idrc.ca/sites/default/files/sp/Documents%20EN/data-visualization-in-review-summary-report.pdf)
   * [Learning Dashboards: an Overview and Future Research Opportunities](https://core.ac.uk/download/pdf/34593851.pdf)
-  * Dashboards and charts tools: Power BI, Qlikview, Tableau, microstrategy, Looker, Google Data Studio, etc
-    Shiny (R), plotly, D3, etc
+  * Dashboards and charts tools: Power BI, Qlikview, Tableau, microstrategy, Looker, Google Data Studio,    Shiny (R), plotly, D3, etc
   * [Effective Data Visualization Do's and Don’ts](https://blog.asug.com/hubfs/2019%20AC%20Slide%20Decks%20Wednesday/ASUG82597%20-%20Effective%20Data%20Visualization%20Dos%20and%20Don%27ts.pdf)
   * [Functional Visualization Vs Artistic Dashboarding](https://uxplanet.org/functional-visualization-vs-artistic-dashboarding-8764cc117aa9)
   * [Designing and Building Dashboards: The Ultimate Guide to Data Visualizations, Part 1](https://www.geckoboard.com/blog/designing-and-building-dashboards-the-ultimate-guide-to-data-visualizations-part-1/)
@@ -40,7 +39,7 @@
  * AWS
  * Azure
 
-### Software Engineering and DevOps:
+### Software Engineering and DevOps
 * [The Emerging Role of Data Scientists on Software Development Teams](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/MSR-TR-2015-30.pdf)
 * [The Data Science Workflow](https://towardsdatascience.com/the-data-science-workflow-43859db0415)
 * [What is Data Engineering: Explaining the Data Pipeline, Data Warehouse, and Data Engineer Role](https://www.altexsoft.com/blog/datascience/what-is-data-engineering-explaining-data-pipeline-data-warehouse-and-data-engineer-role/)
